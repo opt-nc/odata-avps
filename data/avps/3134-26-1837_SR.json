@@ -1,0 +1,205 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Contrôleur",
+    "direction": "DIRECTION DES SERVICES BANCAIRES",
+    "uniteOrganisationnelle": "Direction des Services Bancaires",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de la Section Conformité et KYC",
+    "placeOrganigramme": "N-4 (par rapport au Directeur général)",
+    "relationsFonctionnelles": [
+      "Chef de Centre",
+      "Services compétents de la DSB",
+      "Pôles du CPB",
+      "Autorités requérantes",
+      "Interlocuteurs internes",
+      "Prestataires"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions de travail",
+        "value": "Déplacements et télétravail possibles selon les missions occupées"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Matériel fourni",
+        "value": "PC portable"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957712.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Le poste de Chargé du contrôle interne et des affaires générales au sein du Centre de Production Bancaire consiste à traiter les réquisitions judiciaires et les droits de communication, assurer le contrôle interne et la maîtrise des risques opérationnels, gérer l'administration générale et les affaires générales du Centre, ainsi que suivre l'activité et l'amélioration continue.",
+  "disambiguatingDescription": "Poste de contrôleur interne au Centre de Production Bancaire de la Direction des Services Bancaires.",
+  "identifier": "3134-26-1837/SR",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chargé du contrôle interne et des affaires générales – Centre de Production Bancaire",
+  "owner": {
+    "@type": "Organization",
+    "name": "Office des Postes et des Télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://bourse-emploi.opt.nc/images/logo-opt-share.png"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": {
+    "@type": "Place",
+    "name": "Direction générale",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 rue Paul Montchovet, Port Plaisance",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "26.88.42",
+    "email": "DRH-candidature@opt.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-04",
+  "directApply": false,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Organisation et fonctionnement de l'OPT-NC",
+      "Connaissance de l'environnement bancaire et de ses obligations réglementaires",
+      "Connaissance des principes du contrôle interne et de la maîtrise des risques opérationnels",
+      "Connaissance des règles relatives à la confidentialité et à la protection des données",
+      "Compréhension des environnements fonctionnels des applications bancaires",
+      "Maîtrise des outils bureautiques et de suivi d'activité"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'Office des Postes et des Télécommunications de Nouvelle-Calédonie (OPT-NC) est un établissement public territorial.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Centre de Production Bancaire"
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Office des Postes et des Télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://bourse-emploi.opt.nc/images/logo-opt-share.png"
+  },
+  "incentiveCompensation": null,
+  "industry": "Services bancaires",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Centre de Production Bancaire",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7 rue Eugène Porcheron, Quartier Latin",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Dès que possible",
+  "occupationalCategory": [
+    "Services bancaires",
+    "Pilotage"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Contrôleur interne",
+    "occupationalCategory": {
+      "@type": "CategoryCode",
+      "codeValue": "K2102",
+      "name": "Contrôle et diagnostic financier"
+    },
+    "code_metier": "OP080",
+    "fiche_metier_url": "https://opt-nc.github.io/odata-referentiel-metiers/familles-metiers/pilotage/op080/"
+  },
+  "responsibilities": [
+    "Réceptionner, analyser et traite les réquisitions judiciaires et les droits de communication conformément aux dispositions réglementaires et aux procédures internes",
+    "Vérifier la recevabilité des demandes, la fiabilité et l'exhaustivité des informations communiquées",
+    "Veille au respect des délais de traitement et des obligations de confidentialité",
+    "Assure les échanges avec les autorités requérantes et les interlocuteurs internes concernés",
+    "Garantit la traçabilité, le suivi et l'archivage des demandes traitées",
+    "Suit et analyse les indicateurs d'activité, de qualité et de respect des délais",
+    "Identifie les anomalies et propose des actions d'amélioration pour sécuriser et optimiser les traitements",
+    "Assure un rôle de référent du contrôle interne auprès des différents pôles du CPB, en lien avec les services compétents de la DSB",
+    "Contribue à la définition et à la mise en œuvre du plan de contrôle interne du Centre",
+    "Organise et réalise les contrôles opérationnels conformément aux procédures internes et aux obligations réglementaires, en collaboration avec les managers du Centre",
+    "Identifie et analyse les anomalies, dysfonctionnements et risques opérationnels",
+    "Suit la mise en œuvre des plans d'actions issus des contrôles internes et des audits",
+    "Accompagne les équipes dans la mise en œuvre des mesures correctrices et s'assure de leur bonne application",
+    "Contribue à la mise à jour et à la fiabilisation des procédures et des outils de contrôle",
+    "Suit et analyse les indicateurs de qualité, de conformité et de maîtrise des risques",
+    "Assure un reporting régulier auprès du Chef de Centre et l'alerte sur les risques identifiés",
+    "Assure la gestion des commandes de fournitures et le suivi des besoins matériels du Centre",
+    "Coordonne et suit les prestations de nettoyage et veille à leur bonne exécution",
+    "Recense les besoins en maintenance, aménagement et travaux et assure le suivi des interventions en lien avec les services compétents",
+    "Assure l'interface avec les services supports et les prestataires pour les questions administratives et logistiques",
+    "Contribue au bon fonctionnement des locaux et à l'amélioration des conditions matérielles de travail",
+    "Participe à l'organisation et au suivi de l'archivage et de la numérisation des dossiers du Centre",
+    "Élabore et actualise les tableaux de bord",
+    "Rend compte régulièrement de son activité au Chef de Centre",
+    "Participe aux projets transversaux visant à optimiser les processus et à renforcer la maîtrise des risques opérationnels",
+    "Réalise toute mission spécifique confiée par la hiérarchie dans le cadre de ses attributions",
+    "Participe aux comités ou réunions pour lesquels sa présence est requise par le Chef du Centre de Production Bancaire",
+    "Contribue à la mise en œuvre des projets d'évolution des activités et des outils bancaires du Centre"
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Appliquer une règle, une procédure ou une réglementation en vigueur",
+    "Analyser des dossiers et contrôler la fiabilité des informations",
+    "Réaliser des contrôles et identifier les anomalies",
+    "Proposer et suivre des actions correctrices",
+    "Élaborer et analyser des tableaux de bord",
+    "Rédiger des procédures, des comptes rendus et des synthèses",
+    "Organiser et prioriser ses activités dans le respect des délais",
+    "Accompagner et conseiller les équipes dans l'application des procédures",
+    "Travailler en transversalité avec différents interlocuteurs",
+    "Rigueur",
+    "Méthode",
+    "Sens de l'organisation",
+    "Intégrité",
+    "Grande discrétion professionnelle",
+    "Autonomie",
+    "Sens des responsabilités",
+    "Esprit d'analyse et de synthèse",
+    "Qualités relationnelles",
+    "Sens de la communication",
+    "Pédagogie",
+    "Capacité à transmettre les bonnes pratiques",
+    "Capacité d'adaptation",
+    "Réactivité",
+    "Esprit d'équipe",
+    "Sens du service public",
+    "Force de proposition",
+    "Capacité d'alerte"
+  ],
+  "specialCommitments": null,
+  "title": "Chargé du contrôle interne et des affaires générales – Centre de Production Bancaire",
+  "totalJobOpenings": 1,
+  "validThrough": "2026-12-25",
+  "workHours": null,
+  "dossier": "dsb"
+}
