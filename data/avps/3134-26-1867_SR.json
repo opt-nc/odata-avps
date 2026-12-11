@@ -1,0 +1,192 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Cadre d'exploitation",
+    "direction": "DIRECTION DES SERVICES BANCAIRES",
+    "uniteOrganisationnelle": "Direction des services Bancaires",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de Section du pôle Comptabilité et Recettes",
+    "placeOrganigramme": "N-4 par rapport au Directeur général",
+    "relationsFonctionnelles": [
+      "Agence comptable",
+      "Auditeurs",
+      "Commissaires aux comptes"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions de travail",
+        "value": "Déplacements et télétravail possibles selon les missions occupées"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fourniture ou mise à disposition de matériels, biens ou services",
+        "value": "PC portable"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952006.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Dans le cadre de la modernisation des services bancaires et du déploiement de son nouveau système d'information, l'OPT-NC renforce son expertise en comptabilité bancaire. Le poste contribue à la fiabilisation des comptes, à la sécurisation des traitements et à la structuration durable de l'activité comptable du centre. Le titulaire apporte une expertise opérationnelle sur les flux bancaires et leur traduction comptable. Il prend en charge les analyses complexes, coordonne techniquement la justification des comptes et l'apurement des suspens, formalise les méthodes et accompagne la montée en compétence de l'équipe.",
+  "disambiguatingDescription": null,
+  "identifier": "3134-26-1867/SR",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Cadre expert en comptabilité bancaire et contrôle comptable - Centre Production Bancaire",
+  "owner": {
+    "@type": "Organization",
+    "name": "Office des Postes et des Télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://bourse-emploi.opt.nc/images/logo-opt-share.png"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "26.88.42",
+    "email": "DRH-candidature@opt.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-11",
+  "directApply": true,
+  "educationRequirements": {
+    "credentialCategory": "Bac+5",
+    "competencyRequired": [
+      "Formation supérieure en comptabilité, finance ou audit, de niveau bac +5 souhaité (DSCG, master CCA ou formation équivalente)",
+      "Connaissance des interfaces entre système de gestion bancaire et comptabilité générale"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'Office des Postes et des Télécommunications de Nouvelle-Calédonie (OPT-NC) est un établissement public territorial.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "Centre de Production Bancaire"
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": true,
+  "experienceRequirements": "Expérience confirmée en comptabilité bancaire, idéalement d'au moins cinq ans, acquise au sein d'un établissement bancaire ou de paiement, ou en cabinet sur des missions significatives de comptabilité bancaire. Une pratique opérationnelle des rapprochements, de la justification des comptes et des arrêtés est attendue. Expérience d'une migration de système bancaire, d'une remise à niveau comptable ou d'une recette fonctionnelle serait un plus.",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Office des Postes et des Télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://bourse-emploi.opt.nc/images/logo-opt-share.png"
+  },
+  "incentiveCompensation": null,
+  "industry": "Services bancaires",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Centre de Production Bancaire",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7 rue Eugène Porcheron Quartier Latin",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Dès que possible",
+  "occupationalCategory": [
+    "Services bancaires"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Gestionnaire comptable",
+    "occupationalCategory": {
+      "@type": "CategoryCode",
+      "codeValue": "M1203",
+      "name": "Audit et contrôle comptables et financiers"
+    },
+    "code_metier": "OP047",
+    "fiche_metier_url": "https://opt-nc.github.io/odata-referentiel-metiers/familles-metiers/finances_budget/op047/"
+  },
+  "responsibilities": [
+    "Fiabiliser les comptes et les écritures du périmètre bancaire, de l'opération d'origine à sa justification comptable",
+    "Analyser les anomalies complexes, leurs causes et leurs impacts ; proposer et suivre les régularisations nécessaires",
+    "Structurer les contrôles comptables, les procédures et les outils de suivi de la section",
+    "Apporter un appui expert aux agents et aux responsables, et contribuer à la sécurisation des évolutions du système bancaire",
+    "Réaliser et coordonner techniquement les rapprochements, lettrages et états de développement des soldes des comptes internes, de transit, de compensation et des comptes de correspondants bancaires, notamment le compte Nostro",
+    "Justifier les encours des comptes courants postaux (CCP) et de la Caisse nationale d'épargne (CNE), et analyser les écarts",
+    "Reconstituer les schémas comptables des chèques, virements, prélèvements, opérations monétiques et opérations sur guichets automatiques bancaires (GAB) ; vérifier leur cohérence et leur bonne exécution",
+    "Examiner les comptes de position de change et de contrevaleur dans le périmètre confié ; identifier et expliquer les écarts",
+    "Recenser et qualifier les suspens par origine, montant, ancienneté et risque ; proposer les priorités d'apurement et suivre leur résolution avec les services concernés",
+    "Investiguer les anomalies de compensation, de monétique, de GAB et de traitement comptable, en retraçant les flux et en distinguant les causes fonctionnelles, techniques et organisationnelles",
+    "Préparer les écritures correctrices et les dossiers justificatifs, obtenir les validations requises et vérifier la résolution effective des écarts. Assurer la traçabilité et l'archivage des travaux",
+    "Alerter sans délai la hiérarchie sur les écarts significatifs, les contrôles non réalisés ou les situations présentant un risque comptable ou financier ; proposer des mesures de sécurisation",
+    "Préparer et fiabiliser les travaux d'arrêté mensuel et de clôture annuelle relevant du CPB, selon le calendrier défini avec l'agence comptable",
+    "Contrôler l'exhaustivité, l'exactitude et la correcte imputation des frais, commissions, intérêts et autres produits bancaires ; rapprocher les données de facturation et de comptabilité",
+    "Analyser les variations et les produits attendus non comptabilisés ; documenter les écarts et proposer les corrections dans le respect des règles de validation",
+    "Constituer les dossiers de justification et contribuer aux réponses aux demandes de l'agence comptable, des auditeurs et des commissaires aux comptes",
+    "Contribuer à la définition et à l'actualisation du plan de surveillance des comptes : contrôles, périodicité, responsabilités, seuils d'alerte et preuves à conserver",
+    "Réaliser les contrôles confiés en respectant la séparation entre préparation, validation et contrôle ; identifier les faiblesses du dispositif et suivre les actions correctrices",
+    "Rédiger, actualiser et tester les procédures et modes opératoires ; vérifier leur appropriation et leur application par l'équipe",
+    "Documenter les traitements manuels et les solutions de contournement, définir les contrôles associés et contribuer à leur suppression lorsqu'une solution pérenne est disponible",
+    "Traduire les besoins comptables en exigences fonctionnelles ; participer à la définition des schémas comptables et à la recette des correctifs, interfaces et nouvelles fonctionnalités",
+    "Construire les contrôles de cohérence des extractions et des états ; contribuer à l'automatisation des rapprochements et à la fiabilisation de la piste d'audit",
+    "Produire des indicateurs utiles au pilotage : comptes justifiés, suspens en nombre et montant, ancienneté des écarts, respect des échéances et réalisation des contrôles",
+    "Former et accompagner les agents sur les cas complexes ; organiser la capitalisation des connaissances et les relais techniques. Coordonner les travaux avec les appuis externes éventuellement mobilisés",
+    "Participer aux groupes de travail et comités liés au périmètre comptable",
+    "Seconder le chef de section et assurer son intérim sur désignation, dans les limites des délégations accordées"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Maîtrise des mécanismes de comptabilité bancaire",
+    "Traduction comptable des moyens de paiement",
+    "Analyse de schéma comptable",
+    "Reconstitution de chaîne d'écritures",
+    "Justification de solde",
+    "Identification de cause d'écart",
+    "Pratique des comptes de transit et de compensation",
+    "Rapprochements de correspondants",
+    "Lettrage",
+    "Apurement des suspens",
+    "Maîtrise des contrôles comptables",
+    "Travaux d'arrêté",
+    "Documentation des régularisations",
+    "Traçabilité des opérations",
+    "Maîtrise d'Excel",
+    "Analyse de données",
+    "Rapprochements de fichiers",
+    "Tableaux croisés dynamiques",
+    "Contrôles de cohérence",
+    "Traitement de volumes significatifs",
+    "Rédaction de procédures applicables",
+    "Explication des risques",
+    "Transmission des méthodes de travail",
+    "Rigueur",
+    "Intégrité",
+    "Confidentialité",
+    "Autonomie",
+    "Discernement",
+    "Capacité d'analyse",
+    "Capacité de synthèse",
+    "Aptitude à prioriser",
+    "Pédagogie",
+    "Coopération",
+    "Formulation d'alerte étayée",
+    "Proposition de solutions concrètes"
+  ],
+  "specialCommitments": null,
+  "title": "Cadre expert en comptabilité bancaire et contrôle comptable - Centre Production Bancaire",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-01",
+  "workHours": null,
+  "dossier": "dsb"
+}
