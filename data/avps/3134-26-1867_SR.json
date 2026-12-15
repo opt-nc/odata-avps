@@ -2,7 +2,7 @@
   "additionalType": {
     "corpsDomaine": "Cadre d'exploitation",
     "direction": "DIRECTION DES SERVICES BANCAIRES",
-    "uniteOrganisationnelle": "DIRECTION DES SERVICES BANCAIRES",
+    "uniteOrganisationnelle": "Direction des services Bancaires",
     "nbAgentsEncadres": 0,
     "superieurHierarchique": "Chef de Section du pôle Comptabilité et Recettes",
     "placeOrganigramme": "N-4 par rapport au Directeur général",
@@ -15,17 +15,17 @@
       {
         "@type": "PropertyValue",
         "name": "Durée de résidence exigée",
-        "value": "Au moins égale à 10 ans"
+        "value": "au moins égale à 10 ans"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fourniture ou mise à disposition de matériels, biens ou services",
+        "value": "PC portable"
       },
       {
         "@type": "PropertyValue",
         "name": "Conditions de travail",
         "value": "Déplacements et télétravail possibles selon les missions occupées"
-      },
-      {
-        "@type": "PropertyValue",
-        "name": "Matériel fourni",
-        "value": "PC portable"
       },
       {
         "@type": "PropertyValue",
@@ -35,7 +35,7 @@
     ]
   },
   "alternateName": null,
-  "description": "Dans le cadre de la modernisation des services bancaires et du déploiement de son nouveau système d'information, l'OPT-NC renforce son expertise en comptabilité bancaire. Le poste contribue à la fiabilisation des comptes, à la sécurisation des traitements et à la structuration durable de l'activité comptable du centre. Le titulaire apporte une expertise opérationnelle sur les flux bancaires et leur traduction comptable. Il prend en charge les analyses complexes, coordonne techniquement la justification des comptes et l'apurement des suspens, formalise les méthodes et accompagne la montée en compétence de l'équipe.",
+  "description": "Dans le cadre de la modernisation des services bancaires et du déploiement de son nouveau système d'information, l'OPT-NC renforce son expertise en comptabilité bancaire. Le poste contribue à la fiabilisation des comptes, à la sécurisation des traitements et à la structuration durable de l'activité comptable du centre.",
   "disambiguatingDescription": "Cadre expert en comptabilité bancaire et contrôle comptable au sein du Centre Production Bancaire.",
   "identifier": "3134-26-1867/SR",
   "image": null,
@@ -54,8 +54,15 @@
   "@context": "https://schema.org",
   "@type": "JobPosting",
   "applicantLocationRequirements": {
-    "@type": "WorkLocationRequirement",
-    "name": "Nouvelle-Calédonie"
+    "@type": "WorkLocation",
+    "name": "Nouvelle-Calédonie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": null,
+      "addressRegion": "Nouvelle-Calédonie",
+      "addressCountry": "NC"
+    }
   },
   "applicationContact": {
     "@type": "ContactPoint",
@@ -68,21 +75,22 @@
   "educationRequirements": {
     "credentialCategory": "Bac+5",
     "competencyRequired": [
-      "Formation supérieure en comptabilité, finance ou audit de niveau bac +5 souhaité (DSCG, master CCA ou formation équivalente)",
-      "Connaissance des interfaces entre système de gestion bancaire et comptabilité générale",
-      "Expérience d'une migration de système bancaire, d'une remise à niveau comptable ou d'une recette fonctionnelle"
+      "Formation supérieure en comptabilité, finance ou audit (DSCG, master CCA ou formation équivalente)",
+      "Connaissance des interfaces entre système de gestion bancaire et comptabilité générale"
     ]
   },
   "eligibilityToWorkRequirement": "Durée de résidence exigée pour le recrutement sur titre : au moins égale à 10 ans",
-  "employerOverview": "L'Office des Postes et des Télécommunications de Nouvelle-Calédonie (OPT-NC) est un établissement public territorial.",
+  "employerOverview": "L'Office des Postes et des Télécommunications de Nouvelle-Calédonie (OPT-NC) est l'employeur public de référence pour les services postaux, financiers et de télécommunications sur le territoire.",
   "employmentType": "FULL_TIME",
   "employmentUnit": {
     "@type": "OrganizationalUnit",
-    "name": "DIRECTION DES SERVICES BANCAIRES"
+    "name": "Centre de Production Bancaire",
+    "url": null,
+    "logo": null
   },
   "estimatedSalary": null,
   "experienceInPlaceOfEducation": true,
-  "experienceRequirements": "Expérience confirmée en comptabilité bancaire, idéalement d'au moins cinq ans, acquise au sein d'un établissement bancaire ou de paiement, ou en cabinet sur des missions significatives de comptabilité bancaire. Une pratique opérationnelle des rapprochements, de la justification des comptes et des arrêtés est attendue.",
+  "experienceRequirements": "Expérience confirmée en comptabilité bancaire, idéalement d'au moins cinq ans, acquise au sein d'un établissement bancaire ou de paiement, ou en cabinet sur des missions significatives de comptabilité bancaire. Une pratique opérationnelle des rapprochements, de la justification des comptes et des arrêtés est attendue. Une expérience d'une migration de système bancaire, d'une remise à niveau comptable ou d'une recette fonctionnelle serait un plus.",
   "hiringOrganization": {
     "@type": "Organization",
     "name": "Office des Postes et des Télécommunications",
@@ -156,24 +164,46 @@
   "securityClearanceRequirement": null,
   "sensoryRequirement": null,
   "skills": [
-    "Maîtrise des mécanismes de comptabilité bancaire et de la traduction comptable des moyens de paiement, comptes de dépôt et produits d'épargne",
-    "Capacité à analyser un schéma comptable, reconstituer une chaîne d'écritures, justifier un solde et identifier la cause d'un écart",
-    "Pratique des comptes de transit et de compensation, des rapprochements de correspondants, du lettrage et de l'apurement des suspens",
-    "Maîtrise des contrôles comptables, des travaux d'arrêté, de la documentation des régularisations et de la traçabilité des opérations",
-    "Très bonne maîtrise d'Excel et de l'analyse de données : rapprochements de fichiers, tableaux croisés dynamiques, contrôles de cohérence et traitement de volumes significatifs",
-    "Capacité à rédiger des procédures applicables, à expliquer les risques et à transmettre des méthodes de travail",
+    "Maîtrise des mécanismes de comptabilité bancaire",
+    "Traduction comptable des moyens de paiement, comptes de dépôt et produits d'épargne",
+    "Analyse de schéma comptable",
+    "Reconstitution de chaîne d'écritures",
+    "Justification de solde",
+    "Identification de cause d'écart",
+    "Pratique des comptes de transit et de compensation",
+    "Rapprochement de correspondants",
+    "Lettrage",
+    "Apurement des suspens",
+    "Maîtrise des contrôles comptables",
+    "Travaux d'arrêté",
+    "Documentation des régularisations",
+    "Traçabilité des opérations",
+    "Maîtrise d'Excel",
+    "Analyse de données",
+    "Rapprochement de fichiers",
+    "Tableaux croisés dynamiques",
+    "Contrôle de cohérence",
+    "Traitement de volumes significatifs",
+    "Rédaction de procédures applicables",
+    "Explication des risques",
+    "Transmission de méthodes de travail",
     "Rigueur",
-    "Intégrité et confidentialité",
-    "Autonomie et discernement",
-    "Capacité d'analyse et de synthèse",
-    "Aptitude à prioriser selon les risques et les échéances",
-    "Pédagogie et coopération",
-    "Capacité à formuler une alerte étayée et à proposer des solutions concrètes"
+    "Intégrité",
+    "Confidentialité",
+    "Autonomie",
+    "Discernement",
+    "Analyse",
+    "Synthèse",
+    "Priorisation",
+    "Pédagogie",
+    "Coopération",
+    "Formulation d'alerte",
+    "Proposition de solutions"
   ],
   "specialCommitments": null,
-  "title": "Cadre expert en comptabilité bancaire et contrôle comptable - Centre Production Bancaire",
+  "title": "Cadre expert en comptabilité bancaire et contrôle comptable",
   "totalJobOpenings": 1,
   "validThrough": "2027-01-01",
-  "workHours": null,
+  "workHours": "Déplacements et télétravail possibles selon les missions occupées",
   "dossier": "dsb"
 }
