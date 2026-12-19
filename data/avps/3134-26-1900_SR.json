@@ -1,0 +1,170 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Contrôleur",
+    "direction": "DIRECTION DE LA POSTE ET DES SERVICES DE PROXIMITE",
+    "uniteOrganisationnelle": "AGENCE DE LA FOA",
+    "nbAgentsEncadres": 4,
+    "superieurHierarchique": "Manager de zone Centre",
+    "placeOrganigramme": "N-3 (par rapport au directeur opérationnel)",
+    "relationsFonctionnelles": [
+      "Manager de zone Centre"
+    ],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions de travail",
+        "value": "horaires de travail du lundi au samedi en fonction du règlement intérieur de l’agence"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fourniture ou mise à disposition de matériels, biens ou services",
+        "value": "néant"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Régimes indemnitaires rattachés au poste de travail",
+        "value": "Indemnité de Chef d’agence"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12952118.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Contrôler et adapter les moyens disponibles en agence, garantir la qualité de service ainsi que le respect des guides et pratiques par les agents, assurer les activités relatives à la position d'agent comptable secondaire, produire le reporting d'activités et en tirer les recommandations éventuelles. Développer des nouveaux services ou activités visant à faire rayonner l'agence sur son territoire. Développer les niveaux de maîtrise des différentes fonctions au sein de l'agence, inspirer, imposer et accompagner les comportements adéquats (prise d'initiative, accueil et conseils client, posture commerciale et entraide mutuelle...) Contribuer à l'attractivité de l'agence et du réseau ainsi qu'à la notoriété/image de l'office",
+  "disambiguatingDescription": null,
+  "identifier": "3134-26-1900/SR",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chef d'agence - Agence de La Foa",
+  "owner": {
+    "@type": "Organization",
+    "name": "Office des Postes et des Télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://www.opt.nc/logo.png"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "26.79.70",
+    "email": "DRH-candidature@opt.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": null,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Maîtriser la comptabilité des agences",
+      "Connaître les offres et la réglementation des produits et services commercialisés par l'OPT",
+      "Maîtriser les outils de bureautique, les applications informatiques et les logiciels de guichet",
+      "Manipuler du numéraire et tenir une caisse"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'Office des Postes et des Télécommunications de Nouvelle-Calédonie (OPT-NC) est un établissement public qui assure des missions de service public dans les domaines de la poste, des télécommunications et des services financiers.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "AGENCE DE LA FOA"
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Office des Postes et des Télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://www.opt.nc/logo.png"
+  },
+  "incentiveCompensation": "Indemnité de Chef d’agence",
+  "industry": "Services publics",
+  "jobBenefits": "Indemnité de Chef d’agence",
+  "jobDuration": null,
+  "jobImmediateStart": null,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Agence de La Foa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "La Foa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Activités postales",
+    "Services bancaires"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Chef d’établissement",
+    "occupationalCategory": {
+      "@type": "CategoryCode",
+      "codeValue": "K2107",
+      "name": "Direction de petite ou moyenne entreprise"
+    },
+    "code_metier": "OP081",
+    "fiche_metier_url": "https://opt-nc.github.io/odata-referentiel-metiers/familles-metiers/pilotage/op081/"
+  },
+  "responsibilities": [
+    "Prévoir et anticiper : analyser l'activité passée (évènements intervenus, volumétrie, d'activités, chiffre d'affaires, ressources utilisées, saisonnalité, stock, valeurs ...) et en tirer les prévisions quant à la mobilisation des moyens nécessaires et leur calendrier de mise en œuvre (travaux, congés des collaborateurs, pic d'activité...) de manière à assurer la continuité de service",
+    "Garantir les bons niveaux de stock fonds et valeurs",
+    "Contrôler la disponibilité et la qualité des moyens nécessaires convenus, alerter la hiérarchie en cas d'écarts et suggérer les adaptations",
+    "Organiser le travail en agence de manière à garantir la qualité de service et la satisfaction des clients ainsi que la meilleure optimisation des moyens alloués",
+    "Contrôler et piloter la bonne compréhension et application par ses équipes de toutes les directives et instructions de travail, guides et procédures ayant attrait soit au métier confié soit aux politiques internes d'amélioration continue (qualité - santé / sécurité / hygiène - RSE...) et de maîtrise des risques (règlementation, risques...)",
+    "Tenir la fonction d'agent de guichet ou d'autres positions de travail lorsque nécessité",
+    "Préserver les intérêts et actifs de l'OPT/agence (conservation des fonds et valeurs, entretien bâtiment, équipement et véhicules...)",
+    "Représenter l'organisme localement dans le cadre des procédures/pratiques mises en œuvre",
+    "Répondre aux obligations incombant à la position d'agent comptable secondaire (production de comptabilité et de reporting)",
+    "Rendre compte de l'activité couverte sur tous les volets de son périmètre, l'analyser et en proposer à sa hiérarchie les enseignements / recommandations",
+    "Apporter une contribution personnelle sur les sujets d'évolution/transformation/ amélioration, en particulier être porteur des démarches Lean au sein de l’agence",
+    "Contribuer à la meilleure efficacité collective de l'entité de rattachement par la capacité à tenir d'autre positions, à élever son niveau de pratique, à tutorer (sur la base du volontariat) /conseiller ses collègues",
+    "Manager l'équipe : s'approprier, mettre en œuvre et incarner les valeurs, les responsabilités et les pratiques managériales",
+    "Veiller au respect des attendus décrits dans les référentiels de fonction de l'OPT (agents et managers)"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "S’exprimer à l’oral",
+    "Rédiger",
+    "Manager",
+    "Diriger une structure, un service",
+    "Expliquer",
+    "Gérer les relations interpersonnelles",
+    "Gérer une relation client",
+    "Piloter une activité",
+    "Accueillir une personne, un groupe, du public",
+    "Animer un groupe, une équipe",
+    "Aisance relationnelle",
+    "Faire preuve de leadership",
+    "Avoir l’esprit d'équipe",
+    "Maîtrise de soi",
+    "Esprit d'initiative",
+    "Être rigoureux",
+    "Faire preuve de discrétion",
+    "Esprit d’entreprise",
+    "Sens du service public"
+  ],
+  "specialCommitments": null,
+  "title": "Chef d'agence - Agence de La Foa",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": "horaires de travail du lundi au samedi en fonction du règlement intérieur de l’agence",
+  "dossier": "dps"
+}
