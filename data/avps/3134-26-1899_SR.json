@@ -1,0 +1,155 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Agent d'exploitation",
+    "direction": "DIRECTION DE LA POSTE ET DES SERVICES DE PROXIMITE",
+    "uniteOrganisationnelle": "AGENCE PRINCIPALE et son annexe de Magenta",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de cellule polyvalent",
+    "placeOrganigramme": "N-5 (par rapport au directeur opérationnel)",
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions de travail",
+        "value": "Semaine de travail du lundi au vendredi (exceptionnellement le samedi, en fonction du règlement intérieur)."
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Régimes indemnitaires rattachés au poste de travail",
+        "value": "indemnité de guichet"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12953468.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Garantir la réalisation effective des opérations en agence (commercialisation, opérations de guichet, activités administratives, tenue de poste et renfort…), dans les meilleures conditions d'accueil du client, de conformité aux guides et pratiques et de délai de réalisation.",
+  "disambiguatingDescription": null,
+  "identifier": "3134-26-1899/SR",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Chargé(e) de contact clientèle - Agence Principale et son annexe de Magenta",
+  "owner": {
+    "@type": "Organization",
+    "name": "Office des postes et télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://bourse-emploi.opt.nc/images/logo-opt-share.png"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "26.84.29",
+    "email": "DRH-candidature@opt.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": true,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Offre et réglementation des produits et services commercialisés par l'OPT",
+      "Organisation et fonctionnement de l'OPT-NC",
+      "Techniques de vente",
+      "Outils de bureautique, applications informatiques et logiciels de guichet",
+      "Techniques de gestes et postures",
+      "Règles d'hygiène et sécurité",
+      "Utiliser les applications informatiques 'métier'",
+      "Manipuler du numéraire, tenir une caisse"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": "L'Office des Postes et des Télécommunications de Nouvelle-Calédonie (OPT-NC) est un établissement public.",
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "AGENCE PRINCIPALE et son annexe de Magenta"
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": null,
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Office des postes et télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://bourse-emploi.opt.nc/images/logo-opt-share.png"
+  },
+  "incentiveCompensation": null,
+  "industry": "Services bancaires et activités postales",
+  "jobBenefits": "indemnité de guichet",
+  "jobDuration": null,
+  "jobImmediateStart": true,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "AGENCE PRINCIPALE et son annexe de Magenta",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": null,
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": "Dès que possible",
+  "occupationalCategory": [
+    "Activités postales",
+    "Services bancaires"
+  ],
+  "physicalRequirement": null,
+  "qualifications": "Permis B",
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Chargé de contact clientèle",
+    "occupationalCategory": {
+      "@type": "CategoryCode",
+      "codeValue": "K1403",
+      "name": "Accueil et services bancaires"
+    },
+    "code_metier": "OP005",
+    "fiche_metier_url": "https://opt-nc.github.io/odata-referentiel-metiers/familles-metiers/vente_relation_client/op005/"
+  },
+  "responsibilities": [
+    "Garantir la réalisation effective des opérations en agence (commercialisation, opérations de guichet, activités administratives, tenue de poste et renfort…) dans les meilleures conditions d'accueil du client, de conformité aux guides et pratiques et de délai de réalisation.",
+    "Réaliser pour le périmètre 'agence', l'ensemble des opérations concourant à la commercialisation, au conseil client, à la délivrance des produits et services ainsi qu'au meilleur accueil et à la satisfaction des clients.",
+    "Garantir la conformité de ces opérations ainsi que les activités dites administratives associées, aux guides, procédures et pratiques internes.",
+    "Maintenir l'implication dans la lutte contre les non-conformités et suggérer les leviers d'une plus grande maîtrise des opérations confiées.",
+    "Produire les auto-contrôles et autres activités permettant une meilleure maîtrise/ couverture des risques.",
+    "Rendre compte de l'activité, l'analyser et proposer toutes sources d'amélioration.",
+    "Contribuer à la meilleure efficacité collective de l'entité de rattachement par la capacité à tenir d'autre positions, à élever son niveau de pratique, à tutorer (sur la base du volontariat) /conseiller ses collègues.",
+    "Veiller au respect des attendus décrits dans les référentiels de fonction de l'OPT (agents et managers)."
+  ],
+  "salaryCurrency": "XPF",
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Gérer une relation client",
+    "Communiquer",
+    "Accueillir une personne, un groupe, du public",
+    "Mettre en œuvre une règle, une norme, une procédure, un protocole",
+    "Gérer une situation de crise, d’urgence ou dangereuse",
+    "Sens du service publique",
+    "Aisance relationnelle",
+    "Esprit d'initiative",
+    "Faculté d’adaptation",
+    "Être rigoureux",
+    "Faire preuve de discrétion",
+    "Avoir l’esprit d'équipe",
+    "Maîtrise de soi"
+  ],
+  "specialCommitments": null,
+  "title": "Chargé(e) de contact clientèle - Agence Principale et son annexe de Magenta",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": "Semaine de travail du lundi au vendredi (exceptionnellement le samedi, en fonction du règlement intérieur)",
+  "dossier": "dps"
+}
