@@ -1,0 +1,168 @@
+{
+  "additionalType": {
+    "corpsDomaine": "Technicien",
+    "direction": "DIRECTION DES MOYENS ET DE L'IMMOBILIER",
+    "uniteOrganisationnelle": "SECTION HOTLINE",
+    "nbAgentsEncadres": 0,
+    "superieurHierarchique": "Chef de Section Hotline (Johan BAS)",
+    "placeOrganigramme": "N-3 (par rapport au directeur opérationnel)",
+    "relationsFonctionnelles": [],
+    "informationsLibres": [
+      {
+        "@type": "PropertyValue",
+        "name": "Conditions de travail",
+        "value": "Bureau"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Matériel fourni",
+        "value": "Poste de travail informatique, tél fixe"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Habilitations requises",
+        "value": "Néant"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Régimes indemnitaires",
+        "value": "Néant"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Fiche d'emploi générique RESPNC",
+        "value": "https://drhfpnc.gouv.nc/sites/default/files/atoms/files/12957424.PDF"
+      }
+    ]
+  },
+  "alternateName": null,
+  "description": "Contribue à la sécurité des systèmes en appliquant les règles de cybersécurité et en traitant les incidents liés aux services sensibles, garantissant ainsi la fiabilité des opérations critiques. Qualifie, oriente et traite les incidents tout en réalisant les demandes de travaux informatiques pour assurer la continuité et la qualité des services.",
+  "disambiguatingDescription": null,
+  "identifier": "3134-26-1894/SR",
+  "image": null,
+  "mainEntityOfPage": null,
+  "name": "Technicien Hotline",
+  "owner": {
+    "@type": "Organization",
+    "name": "Office des Postes et des Télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://bourse-emploi.opt.nc/images/logo-opt-share.png"
+  },
+  "potentialAction": null,
+  "sameAs": null,
+  "subjectOf": null,
+  "url": null,
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "applicantLocationRequirements": null,
+  "applicationContact": {
+    "@type": "ContactPoint",
+    "telephone": "26.74.82",
+    "email": "DRH-candidature@opt.nc"
+  },
+  "baseSalary": null,
+  "datePosted": "2026-12-18",
+  "directApply": null,
+  "educationRequirements": {
+    "credentialCategory": null,
+    "competencyRequired": [
+      "Maîtrise des outils d’un outil de gestion de ticket",
+      "Expérience en micro-informatique",
+      "Solide connaissance des systèmes d’exploitation Microsoft",
+      "Bonne connaissance des logiciels Microsoft (Suite Office)",
+      "Connaissances en réseau informatique"
+    ]
+  },
+  "eligibilityToWorkRequirement": null,
+  "employerOverview": null,
+  "employmentType": "FULL_TIME",
+  "employmentUnit": {
+    "@type": "OrganizationalUnit",
+    "name": "SECTION HOTLINE",
+    "url": null,
+    "logo": null
+  },
+  "estimatedSalary": null,
+  "experienceInPlaceOfEducation": null,
+  "experienceRequirements": "Expérience en micro-informatique",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Office des Postes et des Télécommunications",
+    "url": "https://www.opt.nc",
+    "logo": "https://bourse-emploi.opt.nc/images/logo-opt-share.png"
+  },
+  "incentiveCompensation": null,
+  "industry": "Télécommunications",
+  "jobBenefits": null,
+  "jobDuration": null,
+  "jobImmediateStart": null,
+  "jobLocation": {
+    "@type": "Place",
+    "name": "Centre parc service et maintenance",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "15 rue Fernand FOREST, Ducos",
+      "addressLocality": "Nouméa",
+      "addressRegion": "Province Sud",
+      "addressCountry": "NC",
+      "province": "province Sud"
+    }
+  },
+  "jobLocationType": null,
+  "jobStartDate": null,
+  "occupationalCategory": [
+    "Systèmes d'information"
+  ],
+  "physicalRequirement": null,
+  "qualifications": null,
+  "relevantOccupation": {
+    "@type": "Occupation",
+    "name": "Technicien support utilisateur",
+    "occupationalCategory": {
+      "@type": "CategoryCode",
+      "codeValue": "I1602",
+      "name": "Assistance et support technique en informatique"
+    },
+    "code_metier": "OP071",
+    "fiche_metier_url": "https://opt-nc.github.io/odata-referentiel-metiers/familles-metiers/systemes_d_information/op071/"
+  },
+  "responsibilities": [
+    "Qualifier, orienter et assurer le suivi des incidents pour garantir une résolution rapide et efficace",
+    "Répondre aux sollicitations des utilisateurs (appels téléphoniques, emails ou tickets de support)",
+    "Traiter et réaliser les demandes de travaux informatiques, en veillant à maintenir et mettre à jour la base de connaissances, afin de faciliter le support et le partage d’informations",
+    "Contribuer à la mise en œuvre et à la gestion des applications critiques telles que Endpoints Central et les correctifs zéro day",
+    "Assurer une veille technologique en informatique et cybersécurité, traiter les attaques et incidents liés à la sécurité informatique",
+    "Fournir des instructions claires et concises sur l'utilisation de l'ordinateur et des logiciels, en veillant particulièrement à assister les utilisateurs dans la gestion des problèmes liés aux virus, aux logiciels malveillants et à la sécurité informatique",
+    "Collaborer avec d'autres techniciens informatiques pour résoudre les problèmes plus complexes",
+    "Rédiger, documenter et actualiser les procédures internes pour assurer la conformité et la cohérence des pratiques",
+    "Proposer et mettre en œuvre des solutions visant à améliorer la qualité des services, la productivité et l’organisation du service",
+    "Participer à des projets de développement informatique pour fournir une assistance technique et aider à la mise en place de nouvelles technologies",
+    "Contribuer aux inspections et audits réglementaires",
+    "Soutien technique à la hiérarchie dans les domaines qui lui sont confiés",
+    "Conseille sa hiérarchie sur l’organisation et les moyens à mettre en œuvre"
+  ],
+  "salaryCurrency": null,
+  "securityClearanceRequirement": null,
+  "sensoryRequirement": null,
+  "skills": [
+    "Diagnostiquer et qualifier rapidement les incidents informatiques",
+    "Proposer des solutions adaptées",
+    "Capacité d’écoute et de conseil",
+    "Aptitude à la gestion du stress",
+    "Appliquer rigoureusement les règles de cybersécurité, y compris les attaques ciblées ou les vulnérabilités critiques",
+    "Capacité à rendre compte de son activité et à prioriser l’urgence",
+    "Gestion de l’urgence, réactivité et rapidité d’exécution",
+    "Rigueur et autonomie",
+    "Sens des responsabilités",
+    "Bonne communication et bon relationnel",
+    "Sens de l’anticipation et prise d’initiative",
+    "Force de proposition",
+    "Esprit d’analyse et de synthèse"
+  ],
+  "specialCommitments": null,
+  "title": "Technicien Hotline",
+  "totalJobOpenings": 1,
+  "validThrough": "2027-01-08",
+  "workHours": null,
+  "dossier": "dmi"
+}
