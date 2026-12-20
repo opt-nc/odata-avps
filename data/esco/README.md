@@ -93,13 +93,16 @@ cd scripts/esco && ../../.venv/bin/python search_esco.py occupation "guichetier"
 # finalisation des annotations brutes (build/esco_raw → data/esco)
 .venv/bin/python scripts/esco/finalize_annotations.py [stem …]
 
-# validation complète
-.venv/bin/python scripts/esco/validate_annotations.py --coverage
+# validation complète (--actives : ignore les AVP archivés, comme la CI)
+.venv/bin/python scripts/esco/validate_annotations.py --coverage --actives
 
 # export HuggingFace (build/all_esco.jsonl)
 .venv/bin/python scripts/esco/export_hf.py
 ```
 
 La CI ([`esco-annotations.yml`](../../.github/workflows/esco-annotations.yml))
-valide les annotations à chaque PR et ouvre une issue quand des AVPs
-nouveaux/modifiés n'ont pas d'annotation à jour.
+valide les annotations à chaque PR. Sur `main`, elle tient **une seule** issue
+(label `esco`) listant les AVP **en ligne** sans annotation à jour (les AVP
+archivés, `archive: true`, ne sont pas comptés) : ouverte et assignée (variable
+de dépôt `ALERTE_ASSIGNES`) au premier manque, commentée seulement quand un AVP
+nouveau s'ajoute à la liste, fermée automatiquement quand plus rien ne manque.

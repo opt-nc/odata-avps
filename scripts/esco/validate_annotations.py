@@ -6,12 +6,13 @@ Contrôles effectués :
   2. Chaque escoUri d'occupation existe dans esco.duckdb et le prefLabel_fr correspond
   3. Chaque escoUri de skill existe dans esco.duckdb et le prefLabel_fr correspond
   4. Le fichier AVP source existe et son SHA-256 correspond (sinon → obsolète)
-  5. Chaque AVP de data/avps/ possède une annotation (mode --coverage)
+  5. Chaque AVP de data/avps/ possède une annotation (mode --coverage) ;
+     avec --actives, seulement les AVP en cours (les archivés sont ignorés)
 
 Sortie non-nulle si au moins une erreur. Les annotations obsolètes sont
 signalées en avertissement (erreur avec --strict).
 
-Usage : python scripts/esco/validate_annotations.py [--coverage] [--strict]
+Usage : python scripts/esco/validate_annotations.py [--coverage [--actives]] [--strict]
 """
 import hashlib
 import json
@@ -28,8 +29,30 @@ REPO_ROOT = os.path.normpath(os.path.join(os.path.dirname(__file__), "..", "..")
 AVPS_DIR = os.path.join(REPO_ROOT, "data", "avps")
 ESCO_DIR = os.path.join(REPO_ROOT, "data", "esco")
 SCHEMA_PATH = os.path.join(ESCO_DIR, "esco_annotation.schema.json")
+CONTENT_DIR = os.path.join(REPO_ROOT, "content")
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+ARCHIVE_RE = re.compile(r"^archive:\s*true\s*$", re.MULTILINE)
+
+
+def stems_archives() -> set:
+    """AVP clos : page de content/ dont le front matter porte `archive: true`.
+
+    Même critère que le site (layouts/partials/avp-actives.html). Le JSON d'un AVP
+    archivé reste dans data/avps/ : sans ce filtre, la couverture réclamerait
+    l'annotation d'offres qui ne sont plus en ligne.
+    """
+    archives = set()
+    for racine, _, fichiers in os.walk(CONTENT_DIR):
+        for fn in fichiers:
+            if not fn.endswith(".md"):
+                continue
+            with open(os.path.join(racine, fn), encoding="utf-8") as f:
+                texte = f.read()
+            morceaux = texte.split("---", 2)
+            if texte.startswith("---") and len(morceaux) == 3 and ARCHIVE_RE.search(morceaux[1]):
+                archives.add(os.path.splitext(fn)[0])
+    return archives
 
 
 def sha256_file(path: str) -> str:
@@ -71,6 +94,7 @@ def validate_schema(ann: dict, schema: dict, errors: list, name: str):
 def main():
     strict = "--strict" in sys.argv
     coverage = "--coverage" in sys.argv
+    actives_only = "--actives" in sys.argv
     errors, warnings = [], []
 
     with open(SCHEMA_PATH, encoding="utf-8") as f:
@@ -127,11 +151,18 @@ def main():
                 msg = f"{name}: annotation OBSOLÈTE (sha256 source modifié)"
                 (errors if strict else warnings).append(msg)
 
+    n_archives_ignores = 0
     if coverage:
+        archives = stems_archives() if actives_only else set()
         for fn in sorted(os.listdir(AVPS_DIR)):
-            if fn.endswith(".json") and os.path.splitext(fn)[0] not in annotated_stems:
-                msg = f"data/avps/{fn}: aucune annotation ESCO"
-                (errors if strict else warnings).append(msg)
+            stem = os.path.splitext(fn)[0]
+            if not fn.endswith(".json") or stem in annotated_stems:
+                continue
+            if stem in archives:
+                n_archives_ignores += 1
+                continue
+            msg = f"data/avps/{fn}: aucune annotation ESCO"
+            (errors if strict else warnings).append(msg)
 
     for w in warnings:
         print(f"⚠️  {w}")
@@ -139,6 +170,8 @@ def main():
         print(f"❌ {e}")
     n_ann = len(ann_files)
     print(f"\n📊 {n_ann} annotations vérifiées — {len(errors)} erreur(s), {len(warnings)} avertissement(s)")
+    if n_archives_ignores:
+        print(f"🗄️  {n_archives_ignores} AVP archivé(s) sans annotation, ignoré(s) (--actives)")
     sys.exit(1 if errors else 0)
 
 
