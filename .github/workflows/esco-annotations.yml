@@ -22,14 +22,14 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
       - name: Cache base ESCO DuckDB
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/esco
           key: esco-duckdb-v1.0.1
@@ -37,45 +37,70 @@ jobs:
       - name: Installer les dépendances
         run: pip install duckdb jsonschema
 
+      # --actives : la couverture ne réclame que les AVP en ligne. Les AVP archivés
+      # (archive: true, même critère que le site) gardent leur JSON dans data/avps/,
+      # mais les annoter après coup n'a pas d'intérêt.
       - name: Valider les annotations ESCO (schéma + URIs + fraîcheur + couverture)
         id: validate
         run: |
-          python scripts/esco/validate_annotations.py --coverage | tee validation.log
+          python scripts/esco/validate_annotations.py --coverage --actives | tee validation.log
 
-      - name: Détecter les AVPs non annotés ou obsolètes
+      # Une seule issue (label esco) qui suit l'état réel :
+      #   - ouverte, et assignée (variable de dépôt ALERTE_ASSIGNES), au premier manque ;
+      #   - mise à jour sans bruit à chaque run ;
+      #   - un commentaire, donc une notification, seulement quand un AVP NOUVEAU
+      #     s'ajoute à la liste (pas à chaque publication) ;
+      #   - fermée automatiquement quand plus rien ne manque.
+      - name: Ouvrir, mettre à jour ou fermer l'issue des annotations manquantes
         if: github.event_name != 'pull_request'
-        id: stale
-        run: |
-          MISSING=$(grep -c "⚠️" validation.log || true)
-          echo "missing=$MISSING" >> "$GITHUB_OUTPUT"
-
-      - name: Ouvrir une issue si des annotations manquent
-        if: github.event_name != 'pull_request' && steps.stale.outputs.missing != '0'
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
+        env:
+          ASSIGNES: ${{ vars.ALERTE_ASSIGNES }}
         with:
           script: |
             const fs = require('fs');
-            const log = fs.readFileSync('validation.log', 'utf8');
-            const lines = log.split('\n').filter(l => l.includes('⚠️')).join('\n');
+            const { owner, repo } = context.repo;
+            const runUrl = `${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`;
+            const lignes = fs.readFileSync('validation.log', 'utf8')
+              .split('\n').filter(l => l.includes('⚠️')).map(l => l.trim());
             const title = '🏷️ Annotations ESCO manquantes ou obsolètes';
-            const { data: issues } = await github.rest.issues.listForRepo({
-              owner: context.repo.owner, repo: context.repo.repo,
-              state: 'open', labels: 'esco'
-            });
-            const body = [
-              'Des AVPs sont sans annotation ESCO ou leur annotation est obsolète :',
-              '', '```', lines, '```', '',
-              'Relancer le pipeline d\'annotation (voir `data/esco/README.md`).'
-            ].join('\n');
+            const assignees = (process.env.ASSIGNES || '')
+              .split(',').map(s => s.trim()).filter(Boolean);
+
+            const issues = await github.paginate(github.rest.issues.listForRepo,
+              { owner, repo, state: 'open', labels: 'esco', per_page: 100 });
             const existing = issues.find(i => i.title === title);
-            if (existing) {
-              await github.rest.issues.update({
-                owner: context.repo.owner, repo: context.repo.repo,
-                issue_number: existing.number, body
-              });
-            } else {
-              await github.rest.issues.create({
-                owner: context.repo.owner, repo: context.repo.repo,
-                title, body, labels: ['esco']
-              });
+
+            if (lignes.length === 0) {
+              if (existing) {
+                await github.rest.issues.createComment({ owner, repo, issue_number: existing.number,
+                  body: `✅ Tous les AVP en ligne sont annotés. [Voir le run](${runUrl})` });
+                await github.rest.issues.update({ owner, repo, issue_number: existing.number,
+                  state: 'closed', state_reason: 'completed' });
+              }
+              return;
+            }
+
+            const body = [
+              `**${lignes.length} AVP en ligne** sans annotation ESCO ou avec une annotation obsolète :`,
+              '', '```', ...lignes, '```', '',
+              'Relancer le pipeline d\'annotation (voir `data/esco/README.md`).',
+              'Les AVP archivés ne sont pas comptés.', '',
+              `_Tenue à jour par le workflow « Annotations ESCO » ([dernier run](${runUrl})), fermée automatiquement quand plus rien ne manque._`,
+            ].join('\n');
+
+            if (!existing) {
+              await github.rest.issues.create({ owner, repo, title, body, labels: ['esco'], assignees });
+              return;
+            }
+
+            const avant = new Set((existing.body || '').split('\n').map(l => l.trim()));
+            const nouvelles = lignes.filter(l => !avant.has(l));
+            await github.rest.issues.update({ owner, repo, issue_number: existing.number, body });
+            if (assignees.length && existing.assignees.length === 0) {
+              await github.rest.issues.addAssignees({ owner, repo, issue_number: existing.number, assignees });
+            }
+            if (nouvelles.length) {
+              await github.rest.issues.createComment({ owner, repo, issue_number: existing.number,
+                body: [`🆕 ${nouvelles.length} AVP de plus à annoter :`, '', '```', ...nouvelles, '```'].join('\n') });
             }
