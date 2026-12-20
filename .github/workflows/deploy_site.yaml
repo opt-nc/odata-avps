@@ -23,7 +23,7 @@ jobs:
       avertissements: ${{ steps.journal.outputs.avertissements }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: recursive
           fetch-depth: 0
@@ -39,7 +39,7 @@ jobs:
           git checkout --detach latest
 
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
+        uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3.3.0
         with:
           hugo-version: 'latest'
           extended: true
@@ -76,7 +76,7 @@ jobs:
           echo "avertissements=$(head -n 50 "$RUNNER_TEMP/avertissements.txt" | base64 -w0)" >> "$GITHUB_OUTPUT"
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: ./public
 
@@ -89,7 +89,7 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
   # Ouvre une issue quand le site ne se déploie plus et la referme au retour à la normale ;
   # tient une seconde issue des avertissements du build. Voir .github/scripts/alerte-site.sh.
@@ -103,7 +103,7 @@ jobs:
       issues: write
     steps:
       - name: Checkout (script d'alerte seulement)
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           sparse-checkout: .github/scripts
       - name: Ouvrir, relancer ou fermer les issues d'alerte

@@ -82,7 +82,7 @@ URI inconnue — une URI inventée ne peut pas atteindre `data/esco/`.
 
 ```bash
 # environnement
-uv venv .venv && uv pip install -p .venv/bin/python duckdb jsonschema
+uv venv .venv && uv pip install -p .venv/bin/python -r scripts/esco/requirements.txt
 
 # pré-sélection des candidats (tous les AVPs, ou une liste de stems)
 .venv/bin/python scripts/esco/candidates.py [stem …]

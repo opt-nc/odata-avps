@@ -1,12 +1,37 @@
-# To get started with Dependabot version updates, you'll need to specify which
-# package ecosystems to update and where the package manifests are located.
-# Please see the documentation for all configuration options:
-# https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
-
+# Mises à jour de version proposées chaque semaine, en PR.
+# Les alertes et correctifs de sécurité Dependabot restent actifs en plus (réglage du dépôt).
+#
+# Hors Dependabot, volontairement : Hugo et le thème Relearn sont pris à leur dernière
+# version à chaque build (deploy_site.yaml), avec une issue d'alerte en cas d'échec ou
+# d'avertissements de build. Le commit du submodule themes/ n'est donc pas suivi ici.
 version: 2
 updates:
-  - package-ecosystem: "" # See documentation for possible values
-    directory: "/" # Location of package manifests
+  # Actions épinglées par empreinte de commit (le commentaire donne la version).
+  - package-ecosystem: github-actions
+    directory: /
     schedule:
-      interval: "weekly"
-      
+      interval: weekly
+      day: monday
+      timezone: Pacific/Noumea
+    cooldown:
+      default-days: 3 # laisse passer quelques jours avant d'adopter une version toute neuve
+    groups:
+      actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "chore(ci)"
+
+  # Scripts ESCO : requirements.txt aux versions exactes, compilé depuis requirements.in.
+  - package-ecosystem: pip
+    directory: /scripts/esco
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Pacific/Noumea
+    cooldown:
+      default-days: 3
+    groups:
+      python:
+        patterns: ["*"]
+    commit-message:
+      prefix: "chore(deps)"
