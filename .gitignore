@@ -19,3 +19,8 @@ build/
 
 # Environnement Python local (pipeline ESCO)
 .venv/
+
+# Bytecode Python : régénéré à chaque exécution, propre à la version de Python de la
+# machine (cpython-313, cpython-314…). Trois .pyc avaient été commités avec #579.
+__pycache__/
+*.py[co]
