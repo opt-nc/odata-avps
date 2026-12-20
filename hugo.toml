@@ -89,9 +89,13 @@ weight = 30
   [[module.mounts]]
     source = "layouts"
     target = "layouts"
+  # data/ ne doit fournir que des données (JSON, YAML, TOML, CSV, XML) : Hugo charge TOUT
+  # ce qui s'y trouve et refuse le Markdown. Le README de data/esco/ (PR #579) a cassé le
+  # build le 21/12/2026 : on exclut les .md du montage plutôt que d'interdire la doc.
   [[module.mounts]]
     source = "data"
     target = "data"
+    files = ["! **.md"]
   [[module.mounts]]
     source = "assets"
     target = "assets"
