@@ -7,11 +7,13 @@ on:
       - "data/avps/**"
       - "data/esco/**"
       - "scripts/esco/**"
+      - ".github/workflows/esco-annotations.yml"
   pull_request:
     paths:
       - "data/avps/**"
       - "data/esco/**"
       - "scripts/esco/**"
+      - ".github/workflows/esco-annotations.yml"
   workflow_dispatch:
 
 permissions:
@@ -22,20 +24,20 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.12"
+          python-version: "3.14"
 
       - name: Cache base ESCO DuckDB
-        uses: actions/cache@v6
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.cache/esco
           key: esco-duckdb-v1.0.1
 
       - name: Installer les dépendances
-        run: pip install duckdb jsonschema
+        run: pip install -r scripts/esco/requirements.txt
 
       # --actives : la couverture ne réclame que les AVP en ligne. Les AVP archivés
       # (archive: true, même critère que le site) gardent leur JSON dans data/avps/,
@@ -53,7 +55,7 @@ jobs:
       #   - fermée automatiquement quand plus rien ne manque.
       - name: Ouvrir, mettre à jour ou fermer l'issue des annotations manquantes
         if: github.event_name != 'pull_request'
-        uses: actions/github-script@v9
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         env:
           ASSIGNES: ${{ vars.ALERTE_ASSIGNES }}
         with:
