@@ -17,27 +17,63 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      versions: ${{ steps.versions.outputs.versions }}
+      erreurs: ${{ steps.journal.outputs.erreurs }}
+      avertissements: ${{ steps.journal.outputs.avertissements }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          submodules: recursive 
+          submodules: recursive
           fetch-depth: 0
+
+      # Hugo et le thème Relearn suivent VOLONTAIREMENT leur dernière version publiée,
+      # pour rester à jour. Contrepartie : une nouvelle version peut casser le build du
+      # jour au lendemain (Hugo 0.171 le 04/12/2026, vu seulement le 20/12). Le job
+      # « alerte » en bas de ce fichier ouvre une issue dans ce cas.
+      - name: Thème Relearn à sa dernière version publiée
+        run: |
+          cd themes/hugo-theme-relearn
+          git fetch --force --tags origin
+          git checkout --detach latest
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          # Version ÉPINGLÉE : avec 'latest', Hugo 0.171 (04/12/2026) a cassé le build en
-          # supprimant .Site.Data. Monter de version à la main, en vérifiant le build en local.
-          hugo-version: '0.172.4'
+          hugo-version: 'latest'
           extended: true
 
-      - name: Build with Hugo
+      - name: Versions utilisées
+        id: versions
         run: |
+          v="Hugo $(hugo version | grep -oE 'v[0-9]+\.[0-9]+\.[0-9]+' | head -n 1), Relearn $(head -c 20 themes/hugo-theme-relearn/layouts/partials/version.txt | cut -d+ -f1)"
+          echo "versions=$v" >> "$GITHUB_OUTPUT"
+          echo "### $v" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Build with Hugo
+        shell: bash
+        run: |
+          set -o pipefail
           mkdir -p data
           echo "hash: $(git rev-parse --short HEAD)" > data/git_commit.yaml
-          python3 scripts/enrich_descriptions.py
-          hugo --minify
+          { python3 scripts/enrich_descriptions.py && hugo --minify; } 2>&1 | tee "$RUNNER_TEMP/build.log"
+
+      # Lignes ERROR et WARN du build, pour l'alerte. Les WARN sont aussi affichés en
+      # annotations sur le run : un « deprecated » d'aujourd'hui est l'erreur de demain.
+      - name: Erreurs et avertissements du build
+        id: journal
+        if: always()
+        shell: bash
+        run: |
+          log="$RUNNER_TEMP/build.log"
+          [ -f "$log" ] || exit 0
+          propre() { sed -E "s#${GITHUB_WORKSPACE}/##g; s/[[:space:]]+/ /g" | sort -u; }
+          grep -E '^ERROR' "$log" | propre > "$RUNNER_TEMP/erreurs.txt" || true
+          grep -E '^WARN' "$log" | propre > "$RUNNER_TEMP/avertissements.txt" || true
+          while IFS= read -r l; do echo "::warning title=Avertissement du build::$l"; done < "$RUNNER_TEMP/avertissements.txt"
+          echo "erreurs=$(head -n 30 "$RUNNER_TEMP/erreurs.txt" | base64 -w0)" >> "$GITHUB_OUTPUT"
+          echo "avertissements=$(head -n 50 "$RUNNER_TEMP/avertissements.txt" | base64 -w0)" >> "$GITHUB_OUTPUT"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
@@ -54,3 +90,32 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  # Ouvre une issue quand le site ne se déploie plus et la referme au retour à la normale ;
+  # tient une seconde issue des avertissements du build. Voir .github/scripts/alerte-site.sh.
+  # Personnes à assigner : variable de dépôt ALERTE_ASSIGNES (logins séparés par des virgules).
+  alerte:
+    needs: [build, deploy]
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Checkout (script d'alerte seulement)
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: .github/scripts
+      - name: Ouvrir, relancer ou fermer les issues d'alerte
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BUILD: ${{ needs.build.result }}
+          DEPLOY: ${{ needs.deploy.result }}
+          VERSIONS: ${{ needs.build.outputs.versions }}
+          ERREURS_B64: ${{ needs.build.outputs.erreurs }}
+          AVERTISSEMENTS_B64: ${{ needs.build.outputs.avertissements }}
+          ASSIGNES: ${{ vars.ALERTE_ASSIGNES }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SHA: ${{ github.sha }}
+        run: bash .github/scripts/alerte-site.sh
