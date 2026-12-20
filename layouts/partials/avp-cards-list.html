@@ -12,8 +12,8 @@
         <i class="fas fa-calendar-alt"></i> Clôture : <strong>{{ .Params.date_cloture }}</strong>
       </p>
 
-      {{ if .Params.summary }}
-        <p class="avp-list-card__summary">{{ .Params.summary }}</p>
+      {{ with .RawSummary }}
+        <p class="avp-list-card__summary">{{ . }}</p>
       {{ end }}
 
       <div class="avp-list-card__more">

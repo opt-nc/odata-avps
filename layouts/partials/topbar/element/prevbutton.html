@@ -1,12 +1,16 @@
-{{- $onwidths := cond (isset . "onwidths") .onwidths "show" }}
-{{- $onwidthm := cond (isset . "onwidthm") .onwidthm "show" }}
-{{- $onwidthl := cond (isset . "onwidthl") .onwidthl "show" }}
+{{- /* Surcharge OPT-NC de l'élément « prevbutton » du thème Relearn (9.2+ : les
+       anciens partials topbar/button/*.html ne sont plus appelés). Sur une fiche AVP,
+       navigation circulaire entre toutes les AVP (triées par section puis date). */}}
+{{- $element := partial "_relearn/topbarElementParams.gotmpl" (dict "context" . "type" "prevbutton") }}
+{{- $onwidths := cond (isset $element "onwidths") $element.onwidths "show" }}
+{{- $onwidthm := cond (isset $element "onwidthm") $element.onwidthm "show" }}
+{{- $onwidthl := cond (isset $element "onwidthl") $element.onwidthl "show" }}
 {{- with .page }}
     {{- $currentPage := . }}
     {{- $show := not (.Param "disableNextPrev") }}
     {{- if $show }}
         {{- $startarrow := "🡐" }}
-        {{- if eq (.Language.LanguageDirection | default (T "Reading-direction") | default "ltr") "rtl" }}
+        {{- if eq (.Language.Direction | default (T "Reading-direction") | default "ltr") "rtl" }}
             {{- $startarrow = "🡒" }}
         {{- end }}
         
@@ -40,7 +44,7 @@
             {{- end }}
         {{- else }}
             {{- /* Fallback pour le reste du site */}}
-            {{- $nativePrev := partialCached "_relearn/pagePrev.gotmpl" . .Path }}
+            {{- $nativePrev := partial "_relearn/pagePrev.gotmpl" . }}
             {{- if eq .Kind "page" }}
                 {{- if or (not $nativePrev) (not $nativePrev.Path) }}
                     {{- $allPages := .Site.RegularPages }}

@@ -12,11 +12,11 @@ Les données de cette plateforme sont **intégrables** dans vos applications, sc
 tableaux de bord ou agents IA. Tout passe par le
 [portail d'APIs de l'OPT-NC](https://apigee-optnc-prd-api.apigee.io/).
 
-{{% notice style="primary" title="Obtenir votre clé, en trois étapes" icon="key" %}}
+{{% callout style="primary" title="Obtenir votre clé, en trois étapes" icon="key" %}}
 1. Créez un compte sur le portail, puis une *app* ;
 2. Abonnez-la au produit **`avps`** — l'approbation est automatique ;
 3. Récupérez votre clé API : champ « Key » dans les détails de votre app.
-{{% /notice %}}
+{{% /callout %}}
 
 #### Pour vous aider {#demarrer}
 

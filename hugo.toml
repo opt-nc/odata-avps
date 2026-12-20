@@ -16,7 +16,7 @@ theme = 'hugo-theme-relearn'
   landingPageName = "<i class='fa-fw fas fa-home'></i> Bienvenue"
   collapsibleMenu = true
   disableShortcutsTitle = true
-  author = "OPT-NC"
+  author.name = "OPT-NC"
   images = ["/assets/logo-opt.png"]
 
 [params.topbar]

@@ -14,7 +14,7 @@
     {{ if .Params.ref }}
       {{ $page := . }}
       {{ $key := replace .Params.ref "/" "_" }}
-      {{ with index $.Site.Data.avps $key }}
+      {{ with index hugo.Data.avps $key }}
     <job>
       <title>{{ .title | htmlUnescape }}</title>
       <referencenumber>{{ .identifier }}</referencenumber>

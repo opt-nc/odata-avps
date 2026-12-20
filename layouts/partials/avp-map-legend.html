@@ -5,7 +5,7 @@
   On réutilise le .RelPermalink réel des pages de tag (préfixe /odata-avps/ + accents corrects).
 */ -}}
 {{- $pages := . }}
-{{- $colors := site.Data.families_colors.families }}
+{{- $colors := hugo.Data.families_colors.families }}
 {{- $tagLinks := dict }}
 {{- with site.GetPage "/tags" }}
   {{- range .Pages }}

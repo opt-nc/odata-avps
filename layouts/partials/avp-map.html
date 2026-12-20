@@ -33,7 +33,7 @@
     if (typeof L === "undefined") return;
     L.Icon.Default.imagePath = {{ "vendor/leaflet/images/" | relURL }};
 
-    var FAMILY_COLORS = {{ site.Data.families_colors.families | jsonify | safeJS }};
+    var FAMILY_COLORS = {{ hugo.Data.families_colors.families | jsonify | safeJS }};
 
     var map = L.map("{{ $id }}").setView([{{ index $center 0 }}, {{ index $center 1 }}], {{ $zoom }});
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {

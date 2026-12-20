@@ -53,7 +53,7 @@
       <tr>
         <th scope="row">Famille(s) de métier</th>
         <td>
-          {{- $colors := $.Site.Data.families_colors.families }}
+          {{- $colors := hugo.Data.families_colors.families }}
           {{/* Table slug->URL des pages de tag réelles : .RelPermalink gère le préfixe
           /odata-avps/ ET l'encodage des accents (évite les 404). */}}
           {{- $tagLinks := dict }}
@@ -160,7 +160,7 @@
     L.Icon.Default.imagePath = {{ "vendor/leaflet/images/" | relURL }};
 
     // Pin coloré selon la/les famille(s) de métier (anneau segmenté, même rendu que la carte globale).
-    const FAMILY_COLORS = {{ site.Data.families_colors.families | jsonify | safeJS }};
+    const FAMILY_COLORS = {{ hugo.Data.families_colors.families | jsonify | safeJS }};
     const FAMILIES = {{ .Page.Params.families_metier | jsonify | safeJS }};
     function avpRingIcon() {
       const cols = (FAMILIES && FAMILIES.length)

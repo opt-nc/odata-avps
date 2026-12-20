@@ -28,7 +28,7 @@
 {{- range $encours }}
   {{- $k := replace .Params.ref "/" "_" }}
   {{- $n := 1 }}
-  {{- with index site.Data.avps $k }}{{ with .totalJobOpenings }}{{ $n = . }}{{ end }}{{ end }}
+  {{- with index hugo.Data.avps $k }}{{ with .totalJobOpenings }}{{ $n = . }}{{ end }}{{ end }}
   {{- $postes = add $postes $n }}
 {{- end }}
 
@@ -45,7 +45,7 @@
      sait pas à quelle date exacte elles ont disparu. */ -}}
 {{- $bornes := slice }}
 {{- range $avps }}
-  {{- if and .Params.date .Params.date_cloture }}
+  {{- if and (not .Date.IsZero) .Params.date_cloture }}
     {{- /* Fin de vie de l'offre : sa date d'archivage réelle (posée par le fetcher,
            ou reconstituée depuis git pour les reprises). À défaut, sa date de
            clôture. On borne aussi à la clôture : une offre restée en ligne après
@@ -57,7 +57,7 @@
       {{- if lt $a $fin }}{{ $fin = $a }}{{ end }}
     {{- end }}
     {{- $bornes = $bornes | append (dict
-        "d" (time.AsTime (string .Params.date)).Unix
+        "d" .Date.Unix
         "f" $fin
         "dir" (partial "avp-dir-cle.html" (.Params.direction | default "Non précisée"))
         "met" (.Params.metier_ref_nom | default "Non précisé")
@@ -110,7 +110,7 @@
 {{- /* ---- Série mensuelle : publications et clôtures --------------------- */ -}}
 {{- $mois := slice }}
 {{- range $avps }}
-  {{- with .Params.date }}{{ $mois = $mois | append (substr (string .) 0 7) }}{{ end }}
+  {{- if not .Date.IsZero }}{{ $mois = $mois | append (.Date.Format "2006-01") }}{{ end }}
   {{- with .Params.date_cloture }}{{ $mois = $mois | append (substr (string .) 0 7) }}{{ end }}
 {{- end }}
 {{- $mois = sort (uniq $mois) }}
@@ -139,7 +139,7 @@
 {{- range $m := $mois }}
   {{- $p := 0 }}{{- $c := 0 }}
   {{- range $avps }}
-    {{- with .Params.date }}{{ if eq (substr (string .) 0 7) $m }}{{ $p = add $p 1 }}{{ end }}{{ end }}
+    {{- if and (not .Date.IsZero) (eq (.Date.Format "2006-01") $m) }}{{ $p = add $p 1 }}{{ end }}
     {{- with .Params.date_cloture }}{{ if eq (substr (string .) 0 7) $m }}{{ $c = add $c 1 }}{{ end }}{{ end }}
   {{- end }}
   {{- $pubs = $pubs | append $p }}{{- $clos = $clos | append $c }}
@@ -381,7 +381,7 @@
                    "#E07A5F","#3D5A80","#81B29A","#B56576","#8A817C","#5F0F40"];
     // Charte officielle des familles de métier — la même que les badges et les
     // pins de la carte, pour qu'une famille garde sa couleur partout sur le site.
-    var FAM_COLORS = {{ site.Data.families_colors.families | jsonify | safeJS }};
+    var FAM_COLORS = {{ hugo.Data.families_colors.families | jsonify | safeJS }};
 
     // Deux métiers d'une même famille partageraient la même couleur : on décale
     // donc la luminosité de chacun, ce qui les distingue tout en gardant la

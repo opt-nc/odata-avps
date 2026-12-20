@@ -1,3 +1,7 @@
+{{- define "storeOutputFormat" }}
+    {{- .Store.Set "relearnOutputFormat" "html" }}
+{{- end }}
+
 {{- define "menu" }}
     {{- partial "menu.html" . }}
 {{- end }}
@@ -43,10 +47,10 @@
     </p>
 
     {{/* Si ce tag est une famille de métier, on renvoie vers sa fiche dans le référentiel officiel OPT-NC. */}}
-    {{- $ref := .Site.Data.familles_referentiel }}
+    {{- $ref := hugo.Data.familles_referentiel }}
     {{- $term := or (and .Data .Data.Term) .Title }}
     {{- with index $ref.familles $term }}
-    {{- $couleur := index $.Site.Data.families_colors.families $term | default "#005A9C" }}
+    {{- $couleur := index hugo.Data.families_colors.families $term | default "#005A9C" }}
     <p style="margin-bottom: 2.5rem;">
       <a href="{{ $ref.base_url }}{{ . }}/" target="_blank" rel="noopener"
          class="avp-referentiel-link"

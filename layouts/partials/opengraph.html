@@ -9,11 +9,11 @@
 {{- with trim (or .Description .Summary | plainify | htmlUnescape) "\n\r\t " }}
     <meta property="og:description" content="{{ . }}">
 {{- end }}
-{{- with site.Language.LanguageCode }}
+{{- with site.Language.Locale }}
     <meta property="og:locale" content="{{ replace . `-` `_` }}">
 {{- end }}
 
-{{- if and .IsPage (not (partial "_relearn/pageIsSpecial.gotmpl" .)) }}
+{{- if and .IsPage (not (hasPrefix .Path "/_relearn")) }}
     <meta property="og:type" content="article">
   {{- with or .PublishDate .Date }}
     <meta property="article:published_time" {{ .Format $iso8601 | printf "content=%q" | safeHTMLAttr }}>

@@ -53,7 +53,7 @@
     <title>{{ if .IsHome }}Emploi OPT-NC — Avis de vacance de poste{{ else }}Emploi OPT-NC — {{ .Title }}{{ end }}</title>
     <link>{{ .Permalink }}</link>
     <description>{{ if .IsHome }}Les avis de vacance de poste de l'OPT de Nouvelle-Calédonie, publiés à chaque nouvelle offre.{{ else }}Les avis de vacance de poste de l'OPT-NC pour {{ .Title }}.{{ end }}</description>
-    <language>{{ site.Language.Locale | default .Site.LanguageCode }}</language>
+    <language>{{ site.Language.Locale }}</language>
     <copyright>OPT-NC</copyright>
     <generator>Hugo -- gohugo.io</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -88,7 +88,7 @@
       {{- /* Résumé court et régulier, précédé de la date limite : un abonné voit
              lieu, direction et échéance sans ouvrir l'annonce (le `summary` du
              front matter vaut « Titre, basé à Ville (DIRECTION). »). */}}
-      {{- $resume := .Params.summary | default .Summary -}}
+      {{- $resume := .RawSummary | default .Summary -}}
       {{- with .Params.date_cloture -}}
         {{- $resume = printf "Candidatures jusqu'au %s — %s" (time.Format "02/01/2006" .) $resume -}}
       {{- end }}
@@ -97,7 +97,7 @@
       {{- /* Détail complet, depuis le JSON Schema.org associé à la page — même
              jointure que layouts/index.flux_ats.xml. */}}
       {{- $key := replace .Params.ref "/" "_" -}}
-      {{- $avp := index $.Site.Data.avps $key }}
+      {{- $avp := index hugo.Data.avps $key }}
       <content:encoded>{{ "<![CDATA[" | safeHTML }}
         {{- with $avp }}
           {{- with .description }}<p>{{ . | htmlUnescape | safeHTML }}</p>{{ end }}
